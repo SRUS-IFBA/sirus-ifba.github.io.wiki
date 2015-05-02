@@ -7,5 +7,11 @@ Esse documento visa explicar o funcionamento da aplicação desenvolvida pelos a
 
 
 1. **Tela 1**
+![Tela 1](https://www.dropbox.com/s/9ihmnfkhk62xnak/tela%201.png?dl=0)
 
-![](D:\Usuário\Área de Trabalho\Tela 1.jpg)
+2. **Tela 2**
+![Tela 2](https://www.dropbox.com/s/jkgeov3oecjndje/tela%202.png?dl=0)
+
+3. **Tela 3**
+![Tela 2](https://www.dropbox.com/s/jkgeov3oecjndje/tela%202.png?dl=0)
+
