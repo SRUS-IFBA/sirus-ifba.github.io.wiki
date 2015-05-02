@@ -7,7 +7,8 @@ Esse documento visa explicar o funcionamento da aplicação desenvolvida pelos a
 
 
 1. **Tela 1**
-![Tela 1](https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/p206x206/11200626_818346084910832_7744409180027188168_n.jpg?oh=f3e846d99ea587b8cd32c3e1f16dbca5&oe=55DD1ADE)
+
+![](https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11200626_818346084910832_7744409180027188168_n.jpg?oh=11301a667d196fca5205cabadf7eff0f&oe=55C9DE88)
 
 2. **Tela 2**
 ![Tela 2](https://www.dropbox.com/s/jkgeov3oecjndje/tela%202.png?dl=0)
