@@ -1,5 +1,5 @@
 
-![Logo Sirius](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR366dloJZBM5aCL6ipe9NKtIyIGA_54c3kWW_TgTJC5NzXndq7qg)
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR366dloJZBM5aCL6ipe9NKtIyIGA_54c3kWW_TgTJC5NzXndq7qg" width="95" height="80">
 
 ## Introdução
 
