@@ -53,3 +53,15 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 
 3.Uma tela semelhante ao adicionar “**Apresentação dos Módulos**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Apagar Apresentação dos módulos
+
+1.Para apagar uma Apresentação dos módulos, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 4.
+
+2.Selecione o arquivo desejado:
+<img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/1478966_821060597972714_4322225472945036248_n.jpg?oh=114bd7579e4f4d8b61f893d80d240888&oe=55D15783&__gda__=1440886461_f5199777fe5379f3b7190b41cf9451c2" width="763" height="168"> 
+>**Figura 6**
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Apresentação dos módulos selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
