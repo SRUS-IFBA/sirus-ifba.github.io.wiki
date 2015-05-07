@@ -291,4 +291,6 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Apagar Módulos Catalog
 
-1.Para apagar **Módulos Catalog**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 29:
+1.Para apagar **Módulos Catalog**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 29.
+
+2.
