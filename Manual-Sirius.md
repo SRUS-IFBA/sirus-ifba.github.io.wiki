@@ -42,6 +42,11 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Modificar Apresentação dos módulos
 
-1.Para modificar Apresentação dos módulos, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura:
+1.Para modificar Apresentação dos módulos, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 4:
 <img src="https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11201629_821054047973369_7744936971251158023_n.jpg?oh=89a3da35cd130031390581d7f4ad8674&oe=55DA70E2&__gda__=1439210842_1783d246dd6615b25e0a655f14a3e8ec" width="770" height="353"> 
 >**Figura 4**
+
+
+2.A seguinte tela aparecerá(Figura 5), selecione o arquivo desejado:
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/11165261_821057311306376_5575325587117947385_n.jpg?oh=c3d04c9ba4ab90fe0ab85d8eff6f7248&oe=55D5AAD3" width="763" height="168"> 
+>**Figura 5**
