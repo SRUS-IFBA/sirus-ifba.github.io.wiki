@@ -50,3 +50,6 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 2.A seguinte tela aparecerá(Figura 5), selecione o arquivo desejado:
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/11165261_821057311306376_5575325587117947385_n.jpg?oh=c3d04c9ba4ab90fe0ab85d8eff6f7248&oe=55D5AAD3" width="763" height="168"> 
 >**Figura 5**
+
+
+3.Uma tela semelhante ao adicionar “**Apresentação dos Módulos**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
