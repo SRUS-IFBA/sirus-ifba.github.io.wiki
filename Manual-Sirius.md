@@ -293,4 +293,9 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 1.Para apagar **Módulos Catalog**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 29.
 
-2.
+2.Selecione o arquivo desejado.
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Módulos Catalog selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+
+<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11165164_821280687950705_6465393680738657512_n.jpg?oh=1d74eb390c53bd4d67b89b18f72bf871&oe=55BF8328&__gda__=1440603024_05a4cf088d2654ac1c1fa8fc8e5372ab" width="764" height="198"> 
+>**Figura 31**
