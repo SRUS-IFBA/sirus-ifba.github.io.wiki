@@ -340,7 +340,104 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 1.Para apagar **Visões Atuais Comportamentais**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 34.
 
-2.Selecione o arquivo desejado(Figura 36).
+2.Selecione o arquivo desejado.
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Visões Atuais Comportamentais selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.(Figura 36)
 
 <img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xft1/v/t1.0-9/10592883_821288847949889_9057507382196929057_n.jpg?oh=112b38c1f4c081ee33d79bd4fa2adb93&oe=55C02EC7&__gda__=1440778317_e73bb5a699b0971c5fe89824a130c573" width="858" height="226"> 
 >**Figura 36**
+
+
+***
+# > Visões Comportamentais
+
+### Adicionar Visões Comportamentais
+
+1.Para adicionar **Visões Comportamentais**, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 37.
+
+<img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/10689457_821289521283155_8471104957889965067_n.jpg?oh=65db1324dd47c3846876542979e4cf02&oe=55CD47D3&__gda__=1439093867_6d71483429370726d86ef68ab5e6262c" width="763" height="327"> 
+>**Figura 37**
+
+2.A seguinte tela na Figura 38 aparecerá.
+
+<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11156179_821289984616442_4270335307444667010_n.jpg?oh=19b92652b5443526e18316d99c984d2a&oe=55C2933B&__gda__=1439635075_aec78605f812d6eabef082347b3dd53f" width="763" height="568"> 
+>**Figura 38**
+
+3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Modificar Visões Comportamentais
+
+1.Para modificar Visões Comportamentais, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 39.
+
+<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11233553_821291121282995_8115334022543708093_n.jpg?oh=0a7188e51bc0ae1f8e9f5899fec10c24&oe=55C1DF9D&__gda__=1440548901_b5f610bcfbb19e2c3f84cc7f28578861" width="763" height="327"> 
+>**Figura 39**
+
+2.A seguinte tela aparecerá(Figura 40), selecione o arquivo desejado.
+
+<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/11251632_821291911282916_3350447605641212124_n.jpg?oh=18cef5c0a0a6f35198691a2f08a36660&oe=55C10FAF&__gda__=1438997798_1adf68565a5e443df947e16d13ee937e" width="763" height="169"> 
+>**Figura 40**
+
+3.Uma tela semelhante ao adicionar “**Visão Comportamental**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Apagar Visões Comportamentais
+
+1. Para apagar **Visões Comportamentais**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 39.
+
+2.Selecione o arquivo desejado.
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Visões Comportamentais selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11000708_821292764616164_9189757341790962242_n.jpg?oh=c3a7761d8b6f847730649f4c3e324c7c&oe=55C1DDAB" width="858" height="196"> 
+>**Figura 41**
+
+
+
+***
+# > Visões de Implementação
+
+### Adicionar Visões de Implementação
+
+1.Para adicionar Visões de Implementação, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 42.
+
+<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xtf1/v/t1.0-9/11143122_821293424616098_981658992884474667_n.jpg?oh=0418a2873684a1550502179acb7c3bd8&oe=560C1DC4&__gda__=1439082502_39047d752f1a2cd702eb207397904f79" width="762" height="327"> 
+>**Figura 42**
+
+2.A seguinte tela aparecerá.
+
+3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/11114260_821294204616020_707751699326085236_n.jpg?oh=3795ebb9fe27a89b77ea49a88aefa51c&oe=55E1F81D&__gda__=1439745059_0e4f3af8ba4078cc9ef1e5db15d7d1fd" width="858" height="594"> 
+>**Figura 43**
+
+
+
+### Modificar Visões de Implementação
+
+1.Para modificar **Visões de Implementação**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 44.
+
+<img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/11246033_821297291282378_6831389497212876341_n.jpg?oh=4fe2e2d003881d3066d12dff2a3fed60&oe=55DD52A4&__gda__=1440066605_aee8ce4e7aba62b4d89ea0a8100c6232" width="763" height="325"> 
+>**Figura 44**
+
+2.A seguinte tela aparecerá(Figura 45), selecione o arquivo desejado.
+
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xft1/v/t1.0-9/1509963_821297831282324_2860466514349556710_n.jpg?oh=a34a79e84302c29907a9b3e4d77159c9&oe=55C4E33D" width="858" height="199"> 
+>**Figura 45**
+
+3.Uma tela semelhante ao adicionar “**Visão de Implementação**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Apagar Visões de Implementação
+
+1.Para apagar **Visões de Implementação**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 44.
+
+2.Selecione o arquivo desejado.
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Visões de Implementação selecionados**”, em seguida no botão “Ir”. Então confirme a exclusão.
+
+<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtf1/v/t1.0-9/11039908_821299881282119_7143531719785061849_n.jpg?oh=c4d74f69520daba27a71e3211f70297f&oe=55E1F653&__gda__=1440516872_1e5ce04004c57f9abda5e6c897418362" width="858" height="199"> 
+>**Figura 46**
