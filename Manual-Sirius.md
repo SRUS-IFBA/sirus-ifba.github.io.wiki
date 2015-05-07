@@ -15,6 +15,7 @@ Esse manual fornecerá informações necessárias para realizar com sucesso a ut
 
 Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**. Após isso, clique no botão **Acessar**.
 
+
 <img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11205002_821008237977950_5940417721189636947_n.jpg?oh=2a980a7fcfc786d08701d21cd1bf0976&oe=55C6FDB5&__gda__=1438693645_c62e6da34dd4d439edb9a12693ba1237" width="770" height="353">
 > **Figura 1**
 </br>
@@ -25,8 +26,10 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 
 1.Para adicionar **Apresentação dos Módulos**, clique no botão “**Adicionar**” (selecionado de vermelho), conforme a **Figura 2**:
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11209769_820855404659900_9001300784129904749_n.jpg?oh=cc14212809b1d9a2c6acd7d55716259e&oe=55D43EAF" width="770" height="353"> 
+
+<img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/11159493_821043591307748_4669701009084150414_n.jpg?oh=1414ccf8410e74d8753883149d25ebcc&oe=55DEBDF3&__gda__=1440343362_63e2d924a7c53a5dbe56ec3b9bba8c84" width="770" height="353"> 
 >**Figura 2**
+
 
 2.A seguinte tela aparecerá:
 
