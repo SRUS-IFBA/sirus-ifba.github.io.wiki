@@ -31,7 +31,13 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 >**Figura 2**
 
 
-2.A seguinte tela aparecerá:
+2.A seguinte tela, na Figura 3, aparecerá:
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xta1/v/l/t1.0-9/11165201_821044754640965_5838640243724812305_n.jpg?oh=9e743f6941c20f934637dc8c38b1bd98&oe=55C254ED" width="770" height="353"> 
+>**Figura 3**
+
+
+3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
 
 
 ### 
