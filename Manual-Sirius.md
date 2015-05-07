@@ -206,12 +206,26 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 <img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/11193378_821080834637357_2367526201173691050_n.jpg?oh=4432c23d96046ac4e631f75e41297b29&oe=55E209E1&__gda__=1438857808_24c85e8047a3f80a77ea21d1847487b8" width="764" height="327"> 
 >**Figura 22**
 
-2.A seguinte tela aparecerá(Figura 23a, Figura 23b, Figura 23c):
+2.A seguinte tela aparecerá(Figura 23):
 <img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11245492_821083387970435_5830722452188351610_n.jpg?oh=2d92e44c753af2c594e0a2cb0d5dba7b&oe=55DDDF1D&__gda__=1439824532_0825b4691cc4d00f8c1542d6873ab735" width="765" height="556"> 
->**Figura 23a**
 
 <img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11203273_821083554637085_7616105305478410134_n.jpg?oh=568101c9c9a4af6d20c041c507b80e36&oe=55C70D5A&__gda__=1438896083_0b2f68bce7bcbc1e901f9d6acd961708" width="765" height="556"> 
->**Figura 23b**
 
 <img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/11245486_821083677970406_566514532330964466_n.jpg?oh=5eccf2ad52b0e0ddda425dd0eccfd4a6&oe=55D99575&__gda__=1440363068_6042553c3d60698741f33e64be45db56" width="764" height="236"> 
->**Figura 23c**
+>**Figura 23**
+
+3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Modificar Modelos de Arquitetura Avaliação
+
+1.Para modificar **Modelos de Arquitetura Avaliação**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 24.
+<img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xfa1/v/t1.0-9/11205005_821085067970267_2303842805426398785_n.jpg?oh=2f64e19ed45a41af8ba87aabf8377f62&oe=55BF8653&__gda__=1439303269_224b3b969eea3d5f31024543bc53346d" width="764" height="327"> 
+>**Figura 24**
+
+2.A seguinte tela aparecerá, selecione o arquivo desejado.
+<img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/11203273_821085457970228_5942397319343216600_n.jpg?oh=17524062d57e72be379973f2c7b11c74&oe=55CED10E&__gda__=1438787940_1a35576e271517bb2fc8a91572f2684a" width="764" height="197"> 
+>**Figura 25**
+
+3.Uma tela semelhante ao adicionar “**Modelo de Arquitetura de Avaliação**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
