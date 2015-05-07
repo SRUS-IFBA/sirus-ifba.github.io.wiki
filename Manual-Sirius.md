@@ -274,7 +274,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Modificar Módulos Catalog
 
-1.Para modificar **Módulos Catalog**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 29:
+1.Para modificar **Módulos Catalog**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 29.
 
 <img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/11137114_821278611284246_2660957085824493661_n.jpg?oh=d22063dae0bfa61778fbc9cd441f17f2&oe=55C937B0&__gda__=1439835572_5fe2bf9b5f6f2e685f40fb5941e7b081" width="764" height="326"> 
 >**Figura 29**
@@ -299,3 +299,48 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 <img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11165164_821280687950705_6465393680738657512_n.jpg?oh=1d74eb390c53bd4d67b89b18f72bf871&oe=55BF8328&__gda__=1440603024_05a4cf088d2654ac1c1fa8fc8e5372ab" width="764" height="198"> 
 >**Figura 31**
+
+
+***
+# > Visões Atuais Comportamentais
+
+### Adicionar Visões Atuais Comportamentais
+
+1.Para adicionar Visões Atuais Comportamentais, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 32.
+
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/1377258_821281877950586_3094937578834369723_n.jpg?oh=35d6d2ede943dd3cfa81dbfab61548ad&oe=55D323BC" width="764" height="327"> 
+>**Figura 32**
+
+2.A tela na Figura 33 aparecerá.
+
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xtf1/v/t1.0-9/11070497_821282611283846_5081775538431242838_n.jpg?oh=29a83fc8bbcb8ae2982236e0d5eced3b&oe=55D7B0A4" width="389" height="520"> 
+>**Figura 33**
+
+3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Modificar Visões Atuais Comportamentais
+
+1.Para modificar Visões Atuais Comportamentais, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 34.
+
+<img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/603735_821284467950327_7847089847224740088_n.jpg?oh=9b9eb31e8a342653c53746bca1837b76&oe=55DC7831&__gda__=1438860509_e593a52df05509af64f04cb84fcbc992" width="763" height="327"> 
+>**Figura 34**
+
+2.A seguinte tela aparecerá(Figura 35), selecione o arquivo desejado.
+
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/19310_821287407950033_6852152200934224749_n.jpg?oh=55563442311ecce4116e155e8944ec19&oe=55DDEF31" width="856" height="226"> 
+>**Figura 35**
+
+3.Uma tela semelhante ao adicionar “**Visão Atual Comportamental**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Apagar Visões Atuais Comportamentais
+
+1.Para apagar **Visões Atuais Comportamentais**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 34.
+
+2.Selecione o arquivo desejado(Figura 36).
+
+<img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xft1/v/t1.0-9/10592883_821288847949889_9057507382196929057_n.jpg?oh=112b38c1f4c081ee33d79bd4fa2adb93&oe=55C02EC7&__gda__=1440778317_e73bb5a699b0971c5fe89824a130c573" width="858" height="226"> 
+>**Figura 36**
