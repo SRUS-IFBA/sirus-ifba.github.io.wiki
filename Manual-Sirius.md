@@ -5,7 +5,7 @@
 
 Bem vindo ao Manual da Equipe Sirius sobre o projeto desenvolvido na Disciplina de Engenharia de Software no curso de Bacharelado em Sistemas de Informação no Instituto Federal de Educação, Ciência e Tecnologia da Bahia(IFBA), campus Vitória da Conquista. 
 
-Esse manual fornecerá informações necessárias para realizar com sucesso a utilização do sistema. Este projeto   foi desenvolvido em python (v. 1.5), usando o framework Django (v. 2.7). Pacotes "Pillow" (imagem), "Pisa" (PDF) e Bootstrap V. 3.3.2. Assim temos um ambiente web que permite a documentação projetos de Engenharia de Software.
+Esse manual fornecerá informações necessárias para realizar com sucesso a utilização do sistema. Este projeto   foi desenvolvido em python, usando o framework Django. Pacotes "Pillow" (imagem), "Pisa" (PDF) e Bootstrap V. 3.3.2. Assim temos um ambiente web que permite a documentação projetos de Engenharia de Software.
 
 
 ***
@@ -40,4 +40,8 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 
 
-### 
+### Modificar Apresentação dos módulos
+
+1.Para modificar Apresentação dos módulos, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura:
+<img src="https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11201629_821054047973369_7744936971251158023_n.jpg?oh=89a3da35cd130031390581d7f4ad8674&oe=55DA70E2&__gda__=1439210842_1783d246dd6615b25e0a655f14a3e8ec" width="770" height="353"> 
+>**Figura 4**
