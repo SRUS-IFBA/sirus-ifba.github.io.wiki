@@ -148,7 +148,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 1.Para apagar uma Diretriz, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 14.
 
 2.Selecione o arquivo desejado.
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/10357812_821074427971331_4085039754657154190_n.jpg?oh=b1914767bbfd286e1d98408bbd7c6130&oe=55C44286" width="463" height="327"> 
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/10357812_821074427971331_4085039754657154190_n.jpg?oh=b1914767bbfd286e1d98408bbd7c6130&oe=55C44286" width="763" height="232"> 
 >**Figura 16**
 
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Diretrizes selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
