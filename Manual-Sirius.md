@@ -58,10 +58,34 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Apagar Apresentação dos módulos
 
-1.Para apagar uma Apresentação dos módulos, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 4.
+1.Para apagar uma Apresentação dos módulos, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 4.
 
 2.Selecione o arquivo desejado:
 <img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/1478966_821060597972714_4322225472945036248_n.jpg?oh=114bd7579e4f4d8b61f893d80d240888&oe=55D15783&__gda__=1440886461_f5199777fe5379f3b7190b41cf9451c2" width="763" height="168"> 
 >**Figura 6**
 
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Apresentação dos módulos selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+
+
+
+### Apagar Apresentação dos módulos
+
+1.Para adicionar Apresentação, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 7:
+<img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11245496_821061921305915_7957720527846295829_n.jpg?oh=93c99105e34cfa6ded25e3498aa0a7f0&oe=55DEB0BA&__gda__=1439831347_56af14347b57db36a56201cb3b8d46cf" width="763" height="327"> 
+>**Figura 7**
+
+
+2.A seguinte tela aparecerá(Figura 8):
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xaf1/v/t1.0-9/11082535_821062387972535_1339537019567295873_n.jpg?oh=1bcf4ac7d0705fb3573d8a007cbc7ff0&oe=55C19CD0" width="763" height="401"> 
+>**Figura 8**
+
+
+3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Modificar Apresentação 
+
+1.Para modificar Apresentação dos módulos, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 9:
+<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/10733986_821063971305710_3204802839725472046_n.jpg?oh=eb6281333eb034362da90d52f02b2b06&oe=55D5BEA2&__gda__=1438828314_f7de79f11897e35d982b0212b75b5b24" width="763" height="326"> 
+>**Figura 9**
