@@ -278,3 +278,9 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 <img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/11137114_821278611284246_2660957085824493661_n.jpg?oh=d22063dae0bfa61778fbc9cd441f17f2&oe=55C937B0&__gda__=1439835572_5fe2bf9b5f6f2e685f40fb5941e7b081" width="764" height="326"> 
 >**Figura 29**
+
+
+2.A seguinte tela da Figura 30, selecione o arquivo desejado.
+
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/22314_821279181284189_4197566047852291585_n.jpg?oh=b2cdc399a861f989180db445d2bd29bf&oe=55D1324E" width="764" height="193"> 
+>**Figura 30**
