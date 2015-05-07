@@ -18,8 +18,9 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 <img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11205002_821008237977950_5940417721189636947_n.jpg?oh=2a980a7fcfc786d08701d21cd1bf0976&oe=55C6FDB5&__gda__=1438693645_c62e6da34dd4d439edb9a12693ba1237" width="770" height="353">
 > **Figura 1**
-</br>
 
+
+***
 
 
 ### Adicionar Apresentação dos módulos
@@ -42,7 +43,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Modificar Apresentação dos módulos
 
-1.Para modificar Apresentação dos módulos, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 4:
+1.Para modificar **Apresentação dos módulos**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 4:
 <img src="https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11201629_821054047973369_7744936971251158023_n.jpg?oh=89a3da35cd130031390581d7f4ad8674&oe=55DA70E2&__gda__=1439210842_1783d246dd6615b25e0a655f14a3e8ec" width="770" height="353"> 
 >**Figura 4**
 
@@ -67,10 +68,12 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Apresentação dos módulos selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
 
 
+***
 
-### Apagar Apresentação dos módulos
 
-1.Para adicionar Apresentação, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 7:
+### Adicionar Apresentação
+
+1.Para adicionar Apresentação, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 7:
 <img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11245496_821061921305915_7957720527846295829_n.jpg?oh=93c99105e34cfa6ded25e3498aa0a7f0&oe=55DEB0BA&__gda__=1439831347_56af14347b57db36a56201cb3b8d46cf" width="763" height="327"> 
 >**Figura 7**
 
@@ -86,6 +89,12 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Modificar Apresentação 
 
-1.Para modificar Apresentação dos módulos, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 9:
+1.Para modificar **Apresentação dos módulos**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 9:
 <img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/10733986_821063971305710_3204802839725472046_n.jpg?oh=eb6281333eb034362da90d52f02b2b06&oe=55D5BEA2&__gda__=1438828314_f7de79f11897e35d982b0212b75b5b24" width="763" height="326"> 
 >**Figura 9**
+
+2.A seguinte tela aparecerá, selecione o arquivo desejado:
+<img src="https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/10407207_821066027972171_1515277046873379348_n.jpg?oh=86c4813b2fb4a8dc4a6a71dc204e4517&oe=55C0F383&__gda__=1439413639_ed28373528eb67440fcc94bfcec861ed" width="763" height="213"> 
+>**Figura 10**
+
+3.Uma tela semelhante ao adicionar **Apresentação** aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
