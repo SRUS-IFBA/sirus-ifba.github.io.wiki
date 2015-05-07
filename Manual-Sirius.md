@@ -280,7 +280,15 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 >**Figura 29**
 
 
-2.A seguinte tela da Figura 30, selecione o arquivo desejado.
+2.A seguinte tela na Figura 30, selecione o arquivo desejado.
 
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/22314_821279181284189_4197566047852291585_n.jpg?oh=b2cdc399a861f989180db445d2bd29bf&oe=55D1324E" width="764" height="193"> 
 >**Figura 30**
+
+3.Uma tela semelhante ao adicionar “**Módulo Catalog**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Apagar Módulos Catalog
+
+1.Para apagar **Módulos Catalog**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 29:
