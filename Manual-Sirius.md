@@ -24,8 +24,9 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 ### Adicionar Apresentação dos módulos
 
 
-Para adicionar **Apresentação dos Módulos**, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na **Figura 2**:
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11209769_820855404659900_9001300784129904749_n.jpg?oh=cc14212809b1d9a2c6acd7d55716259e&oe=55D43EAF" width="770" height="353"> > **Figura 2**
+1.Para adicionar **Apresentação dos Módulos**, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na **Figura 2**:
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11209769_820855404659900_9001300784129904749_n.jpg?oh=cc14212809b1d9a2c6acd7d55716259e&oe=55D43EAF" width="770" height="353"> 
+>Figura 2
 
 
 
