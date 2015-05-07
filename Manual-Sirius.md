@@ -136,7 +136,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 >**Figura 14**
 
 2.A seguinte tela aparecerá, selecione o arquivo desejado:
-<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11188279_821071737971600_602610707940391644_n.jpg?oh=ec90d3aeb4da329684b78eaeb0b26e83&oe=55CA2EFB&__gda__=1439951558_d5a0ccb409e791268092cc00da4db13f" width="763" height="327"> 
+<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11188279_821071737971600_602610707940391644_n.jpg?oh=ec90d3aeb4da329684b78eaeb0b26e83&oe=55CA2EFB&__gda__=1439951558_d5a0ccb409e791268092cc00da4db13f" width="763" height="167"> 
 >**Figura 15**
 
 3.Uma tela semelhante ao adicionar Diretrizes aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
@@ -152,3 +152,27 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 >**Figura 16**
 
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Diretrizes selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+
+
+***
+# > Modelos de Arquitetura
+
+### Adicionar Modelos de Arquitetura
+
+1.Para adicionar **Modelos de Arquitetura**, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 17:
+<img src="https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/11150697_821075977971176_8219001162000528938_n.jpg?oh=6e7787b4b40f38715a5fc88fd46e6970&oe=560C04A8&__gda__=1440590452_c83193c32b2d0c3149110651c437d6aa" width="763" height="327"> 
+>**Figura 17**
+
+2.A seguinte tela aparecerá(Figura 18):
+<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/11205963_821076794637761_4013992656690783305_n.jpg?oh=71d1781d852b900a3edd637901c3da39&oe=55BFB36C&__gda__=1440232368_7a0341e7530fc4d4244304302225d73d" width="498" height="694"> 
+>**Figura 18**
+
+3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Modificar Modelos de Arquitetura
+
+1.Para modificar Modelos de Arquitetura, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 19:
+<img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11062140_821077554637685_5901815438711478603_n.jpg?oh=de047e699d39c9e48da09898e35d3bbf&oe=55DDD2DC&__gda__=1440279018_650ea80c131095ec9f5a08cf26c2bc96" width="762" height="328"> 
+>**Figura 19**
