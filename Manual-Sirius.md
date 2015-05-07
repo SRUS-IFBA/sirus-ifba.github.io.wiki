@@ -176,3 +176,22 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 1.Para modificar Modelos de Arquitetura, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 19:
 <img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11062140_821077554637685_5901815438711478603_n.jpg?oh=de047e699d39c9e48da09898e35d3bbf&oe=55DDD2DC&__gda__=1440279018_650ea80c131095ec9f5a08cf26c2bc96" width="762" height="328"> 
 >**Figura 19**
+
+2.A seguinte tela aparecerá, selecione o arquivo desejado.
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/11146534_821079277970846_7597585126206467940_n.jpg?oh=62986bb42a3a1b0bec75ceb07d188129&oe=55DD1146" width="764" height="198"> 
+>**Figura 20**
+
+3.Uma tela semelhante ao adicionar **Modelo de Arquitetura** aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Apagar Modelos de Arquitetura
+
+1.Para apagar alguns **Modelos de Arquitetura**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 19.
+
+2.Selecione o arquivo desejado.
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/11209717_821080051304102_7536444405638254952_n.jpg?oh=9d8d81459c3009af0403d23b57234451&oe=55DFD084" width="764" height="199"> 
+>**Figura 21**
+
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Modelos de Arquitetura selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão
