@@ -21,7 +21,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 
 ***
-
+# > Apresentação dos módulos
 
 ### Adicionar Apresentação dos módulos
 
@@ -69,7 +69,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 
 ***
-
+# > Apresentação
 
 ### Adicionar Apresentação
 
@@ -98,3 +98,23 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 >**Figura 10**
 
 3.Uma tela semelhante ao adicionar **Apresentação** aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Apagar Apresentação 
+
+1.Para apagar uma Apresentação, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 9.
+
+2.Selecione o arquivo desejado.
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xat1/v/t1.0-9/11219250_821068671305240_1534913134621685516_n.jpg?oh=df7ec837c248d0f0977f90620f2df403&oe=55C7BE9D" width="763" height="216"> 
+>**Figura 11**
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Apresentação selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+
+
+***
+# > Diretrizes
+
+### Adicionar Diretrizes
+
+1.
