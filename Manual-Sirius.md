@@ -117,4 +117,38 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Adicionar Diretrizes
 
-1.
+1.Para adicionar Diretrizes, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 12:
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/10354166_821069854638455_4044948425187648403_n.jpg?oh=cc74f1e73f4feea6f06c51ecc69dfc65&oe=55C5AFF5" width="763" height="327"> 
+>**Figura 12**
+
+2.A seguinte tela aparecerá:
+<img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11203255_821070501305057_5779085052151263648_n.jpg?oh=caf95ba1c27724a60932f40af9fb7bdf&oe=55D41C56&__gda__=1438681311_769db0046d5eeec8cccb05f21fd46fdd" width="763" height="279"> 
+>**Figura 13**
+
+3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Modificar Diretrizes
+
+1.Para modificar Diretrizes, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 14:
+<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/11167793_821071234638317_8588552987378333008_n.jpg?oh=9eadd8281eacfbfdb0395a14a9c630ac&oe=55D26032&__gda__=1439519286_9031ad8533a77b20a1b406f70f47787e" width="763" height="327"> 
+>**Figura 14**
+
+2.A seguinte tela aparecerá, selecione o arquivo desejado:
+<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11188279_821071737971600_602610707940391644_n.jpg?oh=ec90d3aeb4da329684b78eaeb0b26e83&oe=55CA2EFB&__gda__=1439951558_d5a0ccb409e791268092cc00da4db13f" width="763" height="327"> 
+>**Figura 15**
+
+3.Uma tela semelhante ao adicionar Diretrizes aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Apagar Diretrizes
+
+1.Para apagar uma Diretriz, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 14.
+
+2.Selecione o arquivo desejado.
+<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/10357812_821074427971331_4085039754657154190_n.jpg?oh=b1914767bbfd286e1d98408bbd7c6130&oe=55C44286" width="763" height="327"> 
+>**Figura 16**
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Diretrizes selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
