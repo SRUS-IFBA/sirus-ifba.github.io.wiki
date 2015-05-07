@@ -194,4 +194,24 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 >**Figura 21**
 
 
-3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Modelos de Arquitetura selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Modelos de Arquitetura selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+
+
+***
+# > Adicionar Modelos de Arquitetura Avaliação
+
+### Adicionar Modelos de Arquitetura Avaliação
+
+1.Para adicionar** Modelos de Arquitetura Avaliação**, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 22.
+<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/11193378_821080834637357_2367526201173691050_n.jpg?oh=4432c23d96046ac4e631f75e41297b29&oe=55E209E1&__gda__=1438857808_24c85e8047a3f80a77ea21d1847487b8" width="764" height="327"> 
+>**Figura 22**
+
+2.A seguinte tela aparecerá(Figura 23a, Figura 23b, Figura 23c):
+<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11245492_821083387970435_5830722452188351610_n.jpg?oh=2d92e44c753af2c594e0a2cb0d5dba7b&oe=55DDDF1D&__gda__=1439824532_0825b4691cc4d00f8c1542d6873ab735" width="765" height="556"> 
+>**Figura 23a**
+
+<img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11203273_821083554637085_7616105305478410134_n.jpg?oh=568101c9c9a4af6d20c041c507b80e36&oe=55C70D5A&__gda__=1438896083_0b2f68bce7bcbc1e901f9d6acd961708" width="765" height="556"> 
+>**Figura 23b**
+
+<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/11245486_821083677970406_566514532330964466_n.jpg?oh=5eccf2ad52b0e0ddda425dd0eccfd4a6&oe=55D99575&__gda__=1440363068_6042553c3d60698741f33e64be45db56" width="764" height="236"> 
+>**Figura 23c**
